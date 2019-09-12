@@ -12,5 +12,10 @@
 * Familiarized with Power system
 * Found current requirements
 * Found required parts  
+* Added safer current sensor to MCU system
+* Coded it to read AC current  
+* Did some testing on the sensor to verify functionality  
 ### Plans  
 * Reassemble Power system and place in a "black box"  
+* Adjust sensitivity of current sensor  
+* Design a PCB with Altium  
