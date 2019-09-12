@@ -19,6 +19,8 @@
 * Added safer current sensor to MCU system
 * Coded it to read AC current  
 * Did some testing on the sensor to verify functionality  
+### Challenges faced  
+* .  
 ### Plans  
 * Reassemble Power system and place in a "black box"  
 * Adjust sensitivity of current sensor  
