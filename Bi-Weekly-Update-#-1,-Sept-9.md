@@ -6,9 +6,11 @@
 ### Challenges faced  
 * I was not aware that Cloud-Functions in Google have to be deleted and re-created if function signature is changed. This resulted in a lot of wasted time being unaware of this behavior.    
 * Integrating Login system with Database was a matter of closing a JavaScript tag properly.  
-  
+* Had to work with outdated documentation with a significantly different API version as a tutorial.    
+* Still struggling with getting Payment system to render properly.  
 ### Plans  
 * Continue working on server-side functions for Payment system  
+* Get the Payment system to at least render client-side
 * Integrate Payment system with Database  
 
 # Buck King    
