@@ -5,7 +5,7 @@
 * Integrated Login system with Database  
 ### Challenges faced  
 * I was not aware that Cloud-Functions in Google have to be deleted and re-created if function signature is changed. This resulted in a lot of wasted time being unaware of this behavior.    
-* Integrating Login system with Database was a matter of closing a Javascript tag properly.  
+* Integrating Login system with Database was a matter of closing a JavaScript tag properly.  
   
 ### Plans  
 * Continue working on server-side functions for Payment system  
